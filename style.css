@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000000;
+    transition: 0.5s ease-in-out;
+    font-family:sans-serif;
+}
+.container{
+    text-align: center;
+    background: rgba(225, 225, 225, 0.2);
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0, 0, 0.1);
+    width: 475px;
+}
+h1{
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: white;
+}
+.color-box{
+    background-color : rgba(225, 225, 225, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    font-size: 18px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: o 3px 10px rgba(0,0, 0, 0.2);
+}
+.color-code{
+    font-weight: bold;
+}
+button{
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.copy-btn{
+    background-color: white;
+    color: #333;
+    border-radius: 100%;
+    padding: 8px;
+    font-size: 20px;
+}
+.flip-btn,.toggle-mode-btn{
+    color: white;
+    width: 100%;
+}
+.flip-btn{
+    background-color:#ff758c ;
+}
+.toggle-mode-btn{
+    background-color: #6a11cb;
+    margin-top: 20px;
+}
+button:hover{
+    transform: scale(1.05);
+    opacity: 0.9;
+}
